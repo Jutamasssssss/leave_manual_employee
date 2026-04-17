@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>คู่มือพนักงาน — ระบบลางาน</title>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--blue:#185FA5;--blue-dark:#0C447C;--blue-light:#EBF3FB;--green:#166534;--green-light:#F0FDF4;--green-border:#86EFAC;--yellow:#92400E;--yellow-light:#FFFBEB;--yellow-border:#FCD34D;--red:#991B1B;--red-light:#FEF2F2;--red-border:#FCA5A5;--bg:#F4F7FB;--card:#fff;--border:#E2E8F0;--border-light:#F1F5F9;--text:#1E293B;--text-sec:#64748B;--radius:12px;--radius-sm:8px;--shadow:0 1px 3px rgba(0,0,0,.06);}
+*{box-sizing:border-box;margin:0;padding:0;}
+body{font-family:'IBM Plex Sans Thai',sans-serif;background:var(--bg);color:var(--text);font-size:14px;line-height:1.6;}
+.hero{background:var(--blue);padding:36px 20px;text-align:center;}
+.hero-logo{width:48px;height:48px;background:rgba(255,255,255,.15);border-radius:12px;display:flex;align-items:center;justify-content:center;margin:0 auto 14px;font-size:16px;font-weight:700;color:#fff;}
+.hero h1{font-size:20px;font-weight:600;color:#fff;margin-bottom:6px;}
+.hero p{font-size:13px;color:rgba(255,255,255,.75);}
+.hero-url{display:inline-block;margin-top:12px;background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.3);border-radius:99px;padding:5px 16px;font-size:12.5px;color:#fff;font-weight:500;}
+.wrap{max-width:760px;margin:0 auto;padding:24px 16px 60px;}
+.sec-hdr{display:flex;align-items:center;gap:10px;margin:28px 0 14px;}
+.sec-num{width:28px;height:28px;border-radius:8px;background:var(--blue);color:#fff;font-size:13px;font-weight:700;display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+.sec-title{font-size:16px;font-weight:600;color:var(--text);}
+.card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:20px;margin-bottom:12px;box-shadow:var(--shadow);}
+.steps{display:flex;flex-direction:column;gap:0;}
+.step{display:flex;gap:14px;padding-bottom:18px;position:relative;}
+.step:last-child{padding-bottom:0;}
+.step-left{display:flex;flex-direction:column;align-items:center;flex-shrink:0;}
+.step-dot{width:30px;height:30px;border-radius:50%;background:var(--blue);color:#fff;font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center;}
+.step-line{width:2px;flex:1;background:var(--border);margin-top:4px;}
+.step:last-child .step-line{display:none;}
+.step-body{padding-top:3px;}
+.step-title{font-size:14px;font-weight:600;color:var(--text);margin-bottom:4px;}
+.step-desc{font-size:13px;color:var(--text-sec);line-height:1.65;}
+.step-desc strong{color:var(--text);}
+.notice{display:flex;gap:10px;align-items:flex-start;padding:11px 14px;border-radius:var(--radius-sm);font-size:13px;line-height:1.6;margin-bottom:10px;}
+.notice-bar{width:3px;border-radius:2px;flex-shrink:0;align-self:stretch;}
+.notice.warn{background:var(--yellow-light);border:1px solid var(--yellow-border);color:var(--yellow);}
+.notice.warn .notice-bar{background:#F59E0B;}
+.notice.info{background:var(--blue-light);border:1px solid #93C5FD;color:#1E40AF;}
+.notice.info .notice-bar{background:#3B82F6;}
+.notice.success{background:var(--green-light);border:1px solid var(--green-border);color:var(--green);}
+.notice.success .notice-bar{background:#22C55E;}
+.notice.danger{background:var(--red-light);border:1px solid var(--red-border);color:var(--red);}
+.notice.danger .notice-bar{background:#EF4444;}
+.badge-pending{display:inline-flex;align-items:center;padding:3px 10px;border-radius:99px;font-size:12px;font-weight:600;background:#FFFBEB;color:#92400E;border:1px solid #FCD34D;}
+.badge-approved{display:inline-flex;align-items:center;padding:3px 10px;border-radius:99px;font-size:12px;font-weight:600;background:#BBF7D0;color:#166534;border:1px solid #86EFAC;}
+.badge-rejected{display:inline-flex;align-items:center;padding:3px 10px;border-radius:99px;font-size:12px;font-weight:600;background:#FECACA;color:#991B1B;border:1px solid #FCA5A5;}
+table{width:100%;border-collapse:collapse;font-size:13px;}
+th{background:var(--blue);color:#fff;padding:8px 12px;text-align:left;font-weight:600;}
+td{padding:8px 12px;border-bottom:1px solid var(--border-light);vertical-align:top;}
+tr:last-child td{border-bottom:none;}
+tr:nth-child(even) td{background:#F8FAFC;}
+.chip{display:inline-block;background:var(--blue-light);color:var(--blue-dark);border-radius:4px;padding:1px 7px;font-size:11.5px;font-weight:600;}
+.chip-red{display:inline-block;background:#FEF2F2;color:#991B1B;border-radius:4px;padding:1px 7px;font-size:11.5px;font-weight:600;}
+.chip-green{display:inline-block;background:#F0FDF4;color:#166534;border-radius:4px;padding:1px 7px;font-size:11.5px;font-weight:600;}
+.faq-item{border:1px solid var(--border);border-radius:var(--radius-sm);margin-bottom:8px;overflow:hidden;}
+.faq-q{padding:11px 14px;font-size:13.5px;font-weight:600;color:var(--text);background:var(--bg);display:flex;align-items:center;gap:8px;}
+.faq-q-icon{width:22px;height:22px;border-radius:6px;background:var(--blue-light);color:var(--blue);font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+.faq-a{padding:10px 14px 12px 44px;font-size:13px;color:var(--text-sec);background:var(--card);line-height:1.65;border-top:1px solid var(--border-light);}
+.footer{text-align:center;margin-top:40px;font-size:12px;color:#94A3B8;}
+.footer a{color:var(--blue);}
+@media print{body{background:#fff;}.hero{-webkit-print-color-adjust:exact;print-color-adjust:exact;}}
+</style>
+</head>
+<body>
+<div class="hero">
+  <div class="hero-logo">C7</div>
+  <h1>คู่มือการใช้งานระบบลางาน — สำหรับพนักงาน</h1>
+  <p>CMC และ Customer Service</p>
+  <div class="hero-url">https://jutamasssssss.github.io/LeaveCMC-CS/</div>
+</div>
+<div class="wrap">
+
+  <div class="sec-hdr"><div class="sec-num">1</div><div class="sec-title">วิธีเข้าใช้งานและยื่นคำขอลา</div></div>
+  <div class="card">
+    <div class="steps">
+      <div class="step">
+        <div class="step-left"><div class="step-dot">1</div><div class="step-line"></div></div>
+        <div class="step-body">
+          <div class="step-title">เปิดลิงก์ระบบลางาน</div>
+          <div class="step-desc">เปิดบราวเซอร์ไปที่ <strong>https://jutamasssssss.github.io/LeaveCMC-CS/</strong></div>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-left"><div class="step-dot">2</div><div class="step-line"></div></div>
+        <div class="step-body">
+          <div class="step-title">อ่านเงื่อนไขและกดยอมรับ</div>
+          <div class="step-desc">อ่านเงื่อนไข 5 ข้อให้ครบ → ติ๊กถูก → กด <strong>"ยอมรับและเข้าสู่ระบบลางาน"</strong></div>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-left"><div class="step-dot">3</div><div class="step-line"></div></div>
+        <div class="step-body">
+          <div class="step-title">เลือกทีมและชื่อของคุณ</div>
+          <div class="step-desc">แท็บ <strong>"ขออนุมัติลา"</strong> → เลือกทีม → เลือกชื่อพนักงานของคุณ</div>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-left"><div class="step-dot">4</div><div class="step-line"></div></div>
+        <div class="step-body">
+          <div class="step-title">กรอกรายละเอียดการลา</div>
+          <div class="step-desc">
+            • เลือก <strong>ประเภทการลา</strong><br>
+            • เลือก <strong>วันที่เริ่ม</strong> และ <strong>วันที่สิ้นสุด</strong><br>
+            • <strong>แนบไฟล์หลักฐาน</strong> (ถ้าจำเป็น)<br>
+            • ใส่ <strong>หมายเหตุ</strong> (ถ้ามี)
+          </div>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-left"><div class="step-dot">5</div><div class="step-line"></div></div>
+        <div class="step-body">
+          <div class="step-title">กดยื่นคำขอลา</div>
+          <div class="step-desc">กด <strong>"ยื่นคำขอลา"</strong> รอสักครู่ → จะวิ่งไปหน้าสำเร็จ พร้อมปุ่ม <strong>"ยกเลิกคำขอ"</strong> หากเปลี่ยนใจ</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="notice warn"><div class="notice-bar"></div><div><strong>ลากิจ / ลาพักร้อน</strong> ต้องแจ้งล่วงหน้าอย่างน้อย <strong>7 วันทำการ</strong> ระบบจะไม่ยอมให้ Submit ถ้าไม่ครบ</div></div>
+  <div class="notice danger"><div class="notice-bar"></div><div><strong>ลาป่วย</strong> ต้องโทรแจ้งล่วงหน้า 2 ชั่วโมงก่อนเข้างาน พร้อม Screenshot LINE เป็นหลักฐาน</div></div>
+  <div class="notice info"><div class="notice-bar"></div><div>การลาอื่นๆ ติดต่อ <strong>Manager หรือ Assistant Manager</strong> โดยตรง</div></div>
+
+  <div class="sec-hdr"><div class="sec-num">2</div><div class="sec-title">ประเภทการลาและเงื่อนไข</div></div>
+  <div class="card" style="padding:0;overflow:hidden;">
+    <table>
+      <tr><th>ประเภทการลา</th><th>เงื่อนไข</th><th>แนบไฟล์</th></tr>
+      <tr><td><strong>ลาป่วย</strong></td><td>แจ้งล่วงหน้า 2 ชม.</td><td><span class="chip-red">ต้องแนบ</span></td></tr>
+      <tr><td><strong>ลาป่วย – หมอนัด</strong></td><td>มีใบนัดแพทย์</td><td><span class="chip-red">ต้องแนบ</span></td></tr>
+      <tr><td><strong>ลากิจ</strong></td><td>ล่วงหน้า <span class="chip">7 วันทำการ</span></td><td><span class="chip-red">ต้องแนบ</span></td></tr>
+      <tr><td><strong>ลาพักร้อน</strong></td><td>ล่วงหน้า <span class="chip">7 วันทำการ</span></td><td><span class="chip-green">ไม่ต้องแนบ</span></td></tr>
+      <tr><td><strong>ลาชดเชยวันหยุดราชการ</strong></td><td>ภายใน 2 เดือน</td><td><span class="chip-green">ไม่ต้องแนบ</span></td></tr>
+    </table>
+  </div>
+
+  <div class="sec-hdr"><div class="sec-num">3</div><div class="sec-title">วิธีตรวจสอบสถานะการลา</div></div>
+  <div class="card">
+    <div class="steps">
+      <div class="step">
+        <div class="step-left"><div class="step-dot">1</div><div class="step-line"></div></div>
+        <div class="step-body"><div class="step-title">คลิกแท็บ "ตรวจสอบสถานะ"</div><div class="step-desc">แถบด้านบนของหน้าเว็บ</div></div>
+      </div>
+      <div class="step">
+        <div class="step-left"><div class="step-dot">2</div><div class="step-line"></div></div>
+        <div class="step-body"><div class="step-title">เลือกทีมและชื่อของคุณ</div><div class="step-desc">เลือกเฉพาะชื่อตัวเอง เห็นได้เฉพาะข้อมูลของตัวเอง</div></div>
+      </div>
+      <div class="step">
+        <div class="step-left"><div class="step-dot">3</div><div class="step-line"></div></div>
+        <div class="step-body">
+          <div class="step-title">กด "ตรวจสอบสถานะ"</div>
+          <div class="step-desc">ดูสถานะได้เลย:</div>
+          <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:8px;">
+            <span class="badge-pending">รอดำเนินการ</span>
+            <span class="badge-approved">อนุมัติแล้ว</span>
+            <span class="badge-rejected">ไม่อนุมัติ</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="sec-hdr"><div class="sec-num">4</div><div class="sec-title">วิธีขอแก้ไขเวลาเข้า-ออกงาน</div></div>
+  <div class="card">
+    <div class="steps">
+      <div class="step">
+        <div class="step-left"><div class="step-dot">1</div><div class="step-line"></div></div>
+        <div class="step-body"><div class="step-title">คลิกแท็บ "ขอแก้ไขเวลา"</div></div>
+      </div>
+      <div class="step">
+        <div class="step-left"><div class="step-dot">2</div><div class="step-line"></div></div>
+        <div class="step-body">
+          <div class="step-title">กรอกข้อมูล</div>
+          <div class="step-desc">• เลือกทีมและชื่อ<br>• เลือกวันที่<br>• ระบุเวลาเข้า-ออกงานจริง<br>• แนบไฟล์หลักฐาน<br>• ระบุเหตุผล</div>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-left"><div class="step-dot">3</div><div class="step-line"></div></div>
+        <div class="step-body"><div class="step-title">กด "ยื่นคำขอแก้ไขเวลา"</div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="sec-hdr"><div class="sec-num">5</div><div class="sec-title">คำถามที่พบบ่อย</div></div>
+  <div class="faq-item"><div class="faq-q"><div class="faq-q-icon">Q</div>กดยื่นแล้วโหลดนาน ปกติไหม?</div><div class="faq-a">ปกติครับ ใช้เวลา 5-10 วินาที อย่ากดซ้ำ รอจนขึ้นหน้าสำเร็จ</div></div>
+  <div class="faq-item"><div class="faq-q"><div class="faq-q-icon">Q</div>ยื่นไปแล้วเปลี่ยนใจ ทำไงได้บ้าง?</div><div class="faq-a">กดปุ่ม "ยกเลิกคำขอ" ที่หน้าสำเร็จ (ก่อน Manager อนุมัติ) หรือแจ้ง Manager โดยตรง</div></div>
+  <div class="faq-item"><div class="faq-q"><div class="faq-q-icon">Q</div>ระบบขึ้น "ต้องแจ้งล่วงหน้า 7 วันทำการ" แต่จำเป็นต้องลาฉุกเฉิน?</div><div class="faq-a">ติดต่อ Manager หรือ Assistant Manager โดยตรงทันที ระบบไม่สามารถ override กฎนี้ได้</div></div>
+  <div class="faq-item"><div class="faq-q"><div class="faq-q-icon">Q</div>สถานะ "ไม่อนุมัติ" ต้องทำอะไร?</div><div class="faq-a">ติดต่อ Manager หรือ Assistant Manager เพื่อสอบถามเหตุผล แล้วยื่นใหม่</div></div>
+
+  <div class="notice success" style="margin-top:20px;"><div class="notice-bar"></div><div>หากพบปัญหาการใช้งาน ติดต่อ <strong>Manager หรือ Assistant Manager</strong> ของทีมคุณโดยตรง</div></div>
+  <div class="footer"><p>ระบบลางาน — CMC & Customer Service</p><p style="margin-top:4px;"><a href="https://jutamasssssss.github.io/LeaveCMC-CS/">https://jutamasssssss.github.io/LeaveCMC-CS/</a></p></div>
+</div>
+</body>
+</html>
